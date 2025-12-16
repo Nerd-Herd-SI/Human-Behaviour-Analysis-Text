@@ -1,0 +1,74 @@
+{
+  "model_name": "RoBERTa-based Emotion Classifier (Improved)",
+  "roberta_model": "roberta-base",
+  "optimal_threshold": 0.8000000000000002,
+  "emotion_names": [
+    "admiration",
+    "amusement",
+    "anger",
+    "annoyance",
+    "approval",
+    "caring",
+    "confusion",
+    "curiosity",
+    "desire",
+    "disappointment",
+    "disapproval",
+    "disgust",
+    "embarrassment",
+    "excitement",
+    "fear",
+    "gratitude",
+    "grief",
+    "joy",
+    "love",
+    "nervousness",
+    "optimism",
+    "pride",
+    "realization",
+    "relief",
+    "remorse",
+    "sadness",
+    "surprise",
+    "neutral"
+  ],
+  "input_shape": [
+    768
+  ],
+  "num_emotions": 28,
+  "architecture": {
+    "layer_1": {
+      "units": 1024,
+      "activation": "relu",
+      "dropout": 0.4
+    },
+    "layer_2": {
+      "units": 512,
+      "activation": "relu",
+      "dropout": 0.4
+    },
+    "layer_3": {
+      "units": 256,
+      "activation": "relu",
+      "dropout": 0.3
+    },
+    "output": {
+      "units": 28,
+      "activation": "sigmoid"
+    }
+  },
+  "training_info": {
+    "total_epochs": 30,
+    "final_train_loss": 0.9654241800308228,
+    "final_val_loss": 0.9754949808120728,
+    "final_train_auc": 0.8339660167694092,
+    "final_val_auc": 0.8520352244377136
+  },
+  "performance_metrics": {
+    "micro_f1": 0.274473051350969,
+    "macro_f1": 0.25875015263258666,
+    "micro_precision": 0.24606068292064298,
+    "micro_recall": 0.3103034664747511,
+    "hamming_loss": 0.0705108816695767
+  }
+}
